@@ -1,4 +1,4 @@
-## Interface: 120105, 50504, 38002, 20506, 16001, 11509
+## Interface: 120107, 50504, 38002, 20506, 16001, 11509
 ## Title: |cff1784d1ElvUI|r Progressive Colored DataBars
 ## Notes: Text and color options for ElvUI DataBars
 ## Notes-deDE: @localization(locale="deDE", key="Notes", namespace="ToC")@
@@ -34,7 +34,7 @@
 ## Group: ElvUI
 ## IconTexture: Interface\AddOns\ElvUI_PDBC\Media\Icon.png
 
-## X-ElvUI-Version: 16.01
+## X-ElvUI-Version: 16.04
 
 ## X-Curse-Project-ID: 280393
 ## X-WoWI-ID: 24498
